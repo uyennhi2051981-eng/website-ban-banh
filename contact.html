@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ - Tiệm Bánh Tiramisu</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="container py-3">
+
+    <header class="header-1">
+        Tiệm Bánh Tiramisu - Hương Vị Ngọt Ngào
+    </header>
+
+    <nav class="navbar navbar-expand-lg mt-2">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold text-danger" href="index.html">
+                TIRAMISU
+            </a>
+
+            <a class="nav-link" href="index.html">Trang chủ</a>
+            <a class="nav-link" href="about.html">Giới thiệu</a>
+        </div>
+    </nav>
+
+    <section class="py-5">
+
+        <h2 class="section-title">
+            LIÊN HỆ VỚI CHÚNG TÔI
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-6">
+
+                <h4>Thông tin liên hệ</h4>
+
+                <p>
+                    <strong>Tiệm bánh:</strong> Tiệm Bánh Tiramisu
+                </p>
+
+                <p>
+                    <strong>Hotline:</strong> 091 8844 635
+                </p>
+
+                <p>
+                    <strong>Dịch vụ:</strong> Đặt bánh Tiramisu
+                </p>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <form id="contactForm">
+
+                    <div class="mb-3">
+                        <label class="form-label">Họ và tên</label>
+                        <input type="text" class="form-control"
+                            placeholder="Nhập họ và tên" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control"
+                            placeholder="Nhập email" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Nội dung</label>
+                        <textarea class="form-control" rows="4"
+                            placeholder="Nhập nội dung liên hệ"
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-pink">
+                        Gửi liên hệ
+                    </button>
+
+                    <p id="contactMessage" class="text-success mt-3"></p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="mt-4 py-5">
+        <div class="container text-center">
+            © 2026 Tiệm Bánh Tiramisu
+        </div>
+    </footer>
+
+</div>
+
+<script>
+document.getElementById("contactForm").addEventListener(
+    "submit",
+    function(event) {
+        event.preventDefault();
+
+        document.getElementById("contactMessage").textContent =
+            "Cảm ơn bạn đã liên hệ với tiệm bánh!";
+
+        this.reset();
+    }
+);
+</script>
+
+</body>
+</html>
